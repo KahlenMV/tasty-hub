@@ -80,7 +80,7 @@ export default function Home() {
 
       {/* Featured Section */}
       {!searchQuery && !selectedCategory && (
-        <section className="py-16 bg-white">
+        <section id="featured" className="py-16 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="mb-8 text-center md:text-left">
               <h2 className="text-3xl font-bold text-gray-900">Featured Recipes</h2>
@@ -106,7 +106,7 @@ export default function Home() {
       )}
 
       {/* Popular Categories */}
-      <section className="py-16 bg-red-50">
+      <section id="categories" className="py-16 bg-red-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mb-8 text-center md:text-left">
             <h2 className="text-3xl font-bold text-gray-900">Popular Categories</h2>
@@ -130,7 +130,7 @@ export default function Home() {
       </section>
 
       {/* Main Recipe Grid */}
-      <section className="py-16 bg-white">
+      <section id="recipes" className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mb-8 text-center md:text-left">
             <h2 className="text-3xl font-bold text-gray-900">

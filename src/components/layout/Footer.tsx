@@ -1,6 +1,6 @@
 export function Footer() {
     return (
-        <footer className="bg-gradient-to-r from-red-600 to-red-500 text-white py-8">
+        <footer id="about" className="bg-gradient-to-r from-red-600 to-red-500 text-white py-8">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
                 <p className="text-sm">
                     &copy; {new Date().getFullYear()} TastyBites. All rights reserved.

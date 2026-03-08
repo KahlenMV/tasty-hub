@@ -12,9 +12,9 @@ export function Navbar() {
                     </Link>
                     <div className="hidden md:flex gap-6">
                         <Link href="/" className="hover:text-red-100 transition-colors">Home</Link>
-                        <button className="hover:text-red-100 transition-colors">Recipes</button>
-                        <button className="hover:text-red-100 transition-colors">Categories</button>
-                        <button className="hover:text-red-100 transition-colors">About</button>
+                        <Link href="/#recipes" className="hover:text-red-100 transition-colors">Recipes</Link>
+                        <Link href="/#categories" className="hover:text-red-100 transition-colors">Categories</Link>
+                        <Link href="/#about" className="hover:text-red-100 transition-colors">About</Link>
                     </div>
                 </div>
             </div>

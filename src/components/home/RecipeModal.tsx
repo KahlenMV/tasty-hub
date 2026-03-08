@@ -23,7 +23,7 @@ export function RecipeModal({ recipe, isOpen, onClose }: RecipeModalProps) {
 
     return (
         <Dialog open={isOpen} onOpenChange={onClose}>
-            <DialogContent className="max-w-4xl max-h-[90vh] overflow-hidden flex flex-col p-0">
+            <DialogContent className="sm:max-w-7xl max-h-[90vh] overflow-hidden flex flex-col p-0">
                 <ScrollArea className="flex-1 overflow-y-auto">
                     <div className="relative h-64 md:h-80 w-full">
                         <Image
