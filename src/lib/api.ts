@@ -1,19 +1,13 @@
-import { Recipe, RecipeSummary } from "@/types";
-
-const API_KEY = process.env.NEXT_PUBLIC_SPOONACULAR_API_KEY;
-const BASE_URL = "https://api.spoonacular.com/recipes";
+import { Recipe } from "@/types";
 
 export async function getComplexRecipes(query: string = "", category: string = "", number: number = 12) {
     const params = new URLSearchParams({
-        apiKey: API_KEY || "",
         query,
         type: category,
         number: number.toString(),
-        addRecipeInformation: "true",
-        fillIngredients: "true",
     });
 
-    const response = await fetch(`${BASE_URL}/complexSearch?${params.toString()}`);
+    const response = await fetch(`/api/recipes/search?${params.toString()}`);
     if (!response.ok) {
         throw new Error("Failed to fetch recipes");
     }
@@ -22,11 +16,7 @@ export async function getComplexRecipes(query: string = "", category: string = "
 }
 
 export async function getRecipeDetails(id: number) {
-    const params = new URLSearchParams({
-        apiKey: API_KEY || "",
-    });
-
-    const response = await fetch(`${BASE_URL}/${id}/information?${params.toString()}`);
+    const response = await fetch(`/api/recipes/${id}`);
     if (!response.ok) {
         throw new Error("Failed to fetch recipe details");
     }
@@ -35,11 +25,10 @@ export async function getRecipeDetails(id: number) {
 
 export async function getRandomRecipes(number: number = 6) {
     const params = new URLSearchParams({
-        apiKey: API_KEY || "",
         number: number.toString(),
     });
 
-    const response = await fetch(`${BASE_URL}/random?${params.toString()}`);
+    const response = await fetch(`/api/recipes/random?${params.toString()}`);
     if (!response.ok) {
         throw new Error("Failed to fetch random recipes");
     }
